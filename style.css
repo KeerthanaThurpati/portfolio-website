@@ -23,6 +23,9 @@ nav a {
   margin-left: 15px;
   text-decoration: none;
 }
+nav a:hover {
+    color: yellow;
+}
 
 /* Hero */
 .hero {
@@ -31,7 +34,8 @@ nav a {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  background: lightblue;
+  background: linear-gradient(to right,#4facfe, #00f2fe);
+  color: white;
 }
 
 .hero button {
@@ -41,6 +45,11 @@ nav a {
   background: #333;
   color: white;
   cursor: pointer;
+}
+button:hover {
+    background: black;
+    color: white;
+     
 }
 
 /* Sections */
@@ -53,8 +62,14 @@ section {
   margin: 15px;
   padding: 15px;
   border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0.1);
+  transition: 0.3s;
 }
-
+.project:hover {
+    transform: scale(1.05);
+}
+}
 /* Footer */
 footer {
   background: #333;
@@ -68,5 +83,14 @@ footer {
   header {
     flex-direction: column;
     text-align: center;
+  }
+}
+@media (max-width: 768px) {
+  .hero  {
+    text-align: center;
+    padding: 20px;
+  }
+  nav {
+    margin-top: 10px;
   }
 }
